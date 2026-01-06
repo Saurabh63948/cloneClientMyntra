@@ -3,7 +3,7 @@ import {createSlice} from "@reduxjs/toolkit";
 const fetchStatusSlice = createSlice({
   name: 'fetchStatus',
   initialState: {
-    fetchDone: false,
+    fetchDone: false, // false: 'PENDING' and true: 'DONE'
     currentlyFetching: false,
   },
   reducers: {
@@ -21,4 +21,3 @@ const fetchStatusSlice = createSlice({
 
 export const fetchStatusActions = fetchStatusSlice.actions;
 
-export default fetchStatusSlice;
