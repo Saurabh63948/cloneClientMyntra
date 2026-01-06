@@ -1,6 +1,6 @@
 import {configureStore} from "@reduxjs/toolkit"
 import itemSlice from "./itemsSlice";
-import fetchstatusSlice from "./fetchstatusSlice";
+import fetchstatusSlice from "../store/FetchstatusSlice";
 import bagSlice from "./bagSlice";
 const myntraStore = configureStore({
   reducer:{

@@ -21,3 +21,4 @@ const fetchStatusSlice = createSlice({
 
 export const fetchStatusActions = fetchStatusSlice.actions;
 
+export default fetchStatusSlice;
