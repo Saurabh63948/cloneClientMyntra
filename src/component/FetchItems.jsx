@@ -31,4 +31,5 @@ const FetchItems = () => {
   return <></>;
 };
 
-export default FetchItems;
+export default FetchItems
+  ;
